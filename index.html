@@ -134,9 +134,15 @@ blockquote{margin:14px 0 0;background:var(--bg);color:var(--ivory);border-radius
 .two article{border-radius:26px;padding:36px;background:#0e3b37;color:var(--ivory)}
 .two h3{font-size:26px;margin-bottom:10px;letter-spacing:-.04em}
 .two p{color:#d1e2da;font-size:16px}
+.two{align-items:start}
 .two ul{list-style:none;padding:0;margin:20px 0 0}
-.two li{position:relative;padding:9px 0 9px 30px;border-top:1px solid var(--line);font-size:16px;line-height:1.5}
-.two li:before{content:"✓";position:absolute;left:4px;color:var(--coral);font-weight:700}
+.two .key{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.two .key li{border:1px solid var(--line);border-radius:999px;padding:8px 6px;font-size:16px;font-weight:700;text-align:center}
+.two details{margin-top:22px;border-top:1px solid var(--line)}
+.two summary{cursor:pointer;padding:14px 0 0;font-size:15px;font-weight:700;color:var(--coral);min-height:44px}
+.two .all{margin-top:8px}
+.two .all li{padding:4px 0 4px 14px;position:relative;font-size:15px;color:#d1e2da;line-height:1.55}
+.two .all li:before{content:"·";position:absolute;left:2px}
 .rep{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
 .rep dl{margin:0;background:#fffdf7;border:1px solid #e4dfd0;border-radius:22px;padding:8px 28px}
 .rep dl div{display:grid;grid-template-columns:96px 1fr;gap:14px;padding:15px 0;border-bottom:1px solid #ece7d9;font-size:15px}
@@ -182,7 +188,7 @@ nav .l a:not(.btn){display:none}
 <section class="s" id="flow"><div class="w"><p class="k">수업 방식</p><h2>풀이를 점검하는 5단계.</h2><p class="lead">진도·교재·반복량은 학생의 수준과 목표에 따라 달라집니다. 점검의 순서는 같습니다.</p>
 <div class="steps"><div><b>조건 읽기</b><p>주어진 조건과 구할 것을 정확히 정리합니다.</p></div><div><b>개념 연결</b><p>필요한 개념과 적용 조건을 확인합니다.</p></div><div><b>오류 점검</b><p>개념·계산·해석 중 막힌 지점을 구분합니다.</p></div><div><b>핵심 정리</b><p>풀이의 핵심과 기억할 내용을 정리합니다.</p></div><div><b>유사 문제 적용</b><p>다른 문제에서도 스스로 적용하는지 봅니다.</p></div></div>
 <div class="demo"><h3 class="dh">첨삭은 이렇게 합니다</h3><p class="lead">수업 방식을 보여드리려고 새로 만든 예시 이미지입니다. 실제 학생의 풀이가 아닙니다.</p><div class="cases"><figure><button type="button" class="im" data-zoom aria-label="흩어진 풀이를 정리된 풀이로 예시 이미지 크게 보기"><img src="images/demo-before-after.jpg" alt="예시 이미지. 왼쪽은 식이 흩어져 있고 답이 7인 풀이, 오른쪽은 조건, 완전제곱식, 그래프, 최솟값 -3과 최댓값 6을 차례로 적어 답 3을 구한 풀이" loading="lazy" width="1800" height="1170"></button><figcaption><h3>흩어진 풀이를 정리된 풀이로</h3><p>꼭짓점을 놓쳐 7이라고 답한 풀이를, 조건부터 차례로 써서 바로잡습니다.</p></figcaption></figure><figure><button type="button" class="im" data-zoom aria-label="잘한 줄과 놓친 줄을 함께 표시 예시 이미지 크게 보기"><img src="images/demo-red-pen.jpg" alt="예시 이미지. 빨간펜을 쥔 손이 이차방정식 풀이에 “좋아요!”, “조건이 하나 더 있지?”, “양수 k → k>0”이라고 첨삭하는 장면" loading="lazy" width="1800" height="1170"></button><figcaption><h3>잘한 줄과 놓친 줄을 함께 표시</h3><p>답만 고치지 않습니다. 맞은 과정은 짚어 주고, 놓친 조건은 질문으로 다시 찾게 합니다.</p></figcaption></figure></div></div>
-<div class="two" style="margin-top:60px"><article><h3>내신 과정</h3><p>개념에서 시험 실전까지, 학교별 범위와 학생의 취약점을 반영합니다.</p><ul><li>개념 정리</li><li>유형 분석 및 정리</li><li>학교별·지역별 유형 분석 및 정리</li><li>부교재·학습지 분석 및 정리</li><li>유사 문제 정리</li><li>심화 문제 해결력 키우기</li><li>실전 시험 연습</li><li>오답 정리</li></ul></article><article><h3>수능 · 심화</h3><p>복합 개념과 조건을 분석하고, 풀이 전략을 선택하는 힘을 기릅니다.</p><ul><li>개인별·수준별 정리</li><li>수능 유형 정리</li><li>수능에 필요한 심화 개념 정리</li><li>수능 전체 연도 및 최근 5개년 선별 정리</li><li>등급 향상을 위한 최선의 전략과 문제 풀이 제공</li></ul></article></div></div></section>
+<div class="two" style="margin-top:60px"><article><h3>내신 과정</h3><p>개념에서 시험 실전까지, 학교별 범위와 학생의 취약점을 반영합니다.</p><ul class="key"><li>개념 정리</li><li>학교별 분석</li><li>심화 문제</li><li>실전·오답</li></ul><details><summary>자세히 보기</summary><ul class="all"><li>개념 정리</li><li>유형 분석 및 정리</li><li>학교별·지역별 유형 분석 및 정리</li><li>부교재·학습지 분석 및 정리</li><li>유사 문제 정리</li><li>심화 문제 해결력 키우기</li><li>실전 시험 연습</li><li>오답 정리</li></ul></details></article><article><h3>수능 · 심화</h3><p>복합 개념과 조건을 분석하고, 풀이 전략을 선택하는 힘을 기릅니다.</p><ul class="key"><li>수준별 정리</li><li>기출 선별</li><li>심화 개념</li><li>등급 전략</li></ul><details><summary>자세히 보기</summary><ul class="all"><li>개인별·수준별 정리</li><li>수능 유형 정리</li><li>수능에 필요한 심화 개념 정리</li><li>수능 전체 연도 및 최근 5개년 선별 정리</li><li>등급 향상을 위한 최선의 전략과 문제 풀이 제공</li></ul></details></article></div></div></section>
 <section class="s" style="background:#e8eadd"><div class="w rep"><div><p class="k">학부모님께</p><h2>수업에서의 공부가<br>가정에서도 보이도록.</h2><p class="lead">무엇을 배우는지, 어디서 막히는지, 어떤 피드백을 받았는지. 진도보다 구체적인 학습 상태를 전합니다.</p></div>
 <dl><div><dt>학습 내용</dt><dd>단원 · 학습 개념 · 진행 범위</dd></div><div><dt>과제 수행</dt><dd>제출 상태 · 미완료 과제 · 보완 계획</dd></div><div><dt>교사 피드백</dt><dd>이해 수준 · 풀이 습관 · 오류 원인</dd></div><div><dt>오답 점검</dt><dd>재풀이 상태 · 유사 문제 적용</dd></div><div><dt>다음 계획</dt><dd>다음 수업 목표 · 가정 학습 안내</dd></div></dl></div></section>
 </main>
