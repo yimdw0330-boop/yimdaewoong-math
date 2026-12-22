@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>임대웅 수학 | 분당 수내동 중2~고2 수학</title>
-<meta name="claude:search" content="수학 선생님의 개인 브랜드 홈페이지 시안. 어두운 청록 배경의 큰 첫 화면에 선생님 사진 자리, 누르면 수업 방식과 손글씨 풀이가 열리는 여섯 가지 막히는 이유 카드, 포스트잇 첨삭·오답노트 사진, 5단계 풀이 점검, 전화 상담으로 이어지는 한 페이지 사이트.">
+<meta name="claude:search" content="수학 선생님의 개인 브랜드 홈페이지 시안. 어두운 청록 배경의 큰 첫 화면에 선생님 사진 자리, 누르면 수업 방식과 예시 문제가 열리는 여섯 가지 막히는 이유 카드, 포스트잇 첨삭·오답노트 사진, 5단계 풀이 점검, 전화 상담으로 이어지는 한 페이지 사이트.">
 <meta name="description" content="분당 수내동 중2~고2 수학. 답이 아니라 풀이를 봅니다. 결손 진단, 직접 첨삭, 재풀이까지 임대웅 수학.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=STIX+Two+Text:wght@400;600&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#0e3b37;--deep:#082a27;--ivory:#f5f0e6;--coral:#ff9a6c;--ink:#14302d;--line:#ffffff26}
 *{box-sizing:border-box;min-width:0}
@@ -71,8 +71,47 @@ dialog::backdrop{background:#082a27cc}
 .timer div{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:22px 0 12px}
 .timer div span{background:var(--coral);color:#2a1308;border-radius:8px;padding:10px 0;font-weight:700;font-size:15px}
 .timer p{color:#d4e3dc;font-size:15px}
-.timer .flow{text-align:left;color:var(--ivory);margin:22px 0 0;padding:0;list-style-position:inside}
-.timer .flow li{background:#ffffff1a;border-radius:10px;padding:10px 16px;margin-bottom:8px}
+.m{font-family:'STIX Two Text','Cambria Math',Cambria,Georgia,'Noto Sans KR',serif;font-size:1.08em;white-space:nowrap}
+.ex{background:#f5f0e6;border-radius:18px;padding:22px}
+.detail .ex p{color:var(--ink);font-size:15.5px}
+.q{background:#fff;border-radius:12px;padding:16px 18px}
+*+.q{margin-top:22px}
+.q small,.log small{display:block;font-weight:700;font-size:13px;color:#a8492b;margin-bottom:4px}
+.detail .q p{font-size:17px;font-weight:500;line-height:1.75}
+.detail .q .gn{margin-top:8px;font-size:16px;font-weight:400}
+mark{background:#ffd3bd;color:inherit;padding:1px 4px;border-radius:4px}
+.ex em{font-style:normal;font-weight:700;color:#a8492b}
+.detail .st{list-style:none;padding:0;margin:14px 0 0;color:var(--ink)}
+.st li{padding:9px 0;border-bottom:1px solid #ddd6c4;font-size:15.5px;margin:0}
+.st li:last-child{border:0}.st b{display:block;font-size:13.5px;color:#3f625c}
+.sv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:center;margin-top:14px}
+.sv svg{width:100%;height:auto;background:#fff;border-radius:12px}
+.sv text{font:600 13px 'Noto Sans KR',sans-serif;fill:#14302d}.sv .lb{fill:#a8492b}
+.ax{stroke:#8fa39c;stroke-width:1.5;fill:none}.dim{stroke:#b9c6bf;stroke-width:3;fill:none}.hot{stroke:#e0703c;stroke-width:4;fill:none;stroke-linecap:round}.dash{stroke:#0e3b37;stroke-width:1.5;stroke-dasharray:5 5}.dot{fill:#0e3b37}
+.vs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin-top:12px}
+.vs>div{background:#fff;border-radius:12px;padding:14px 16px;border-top:4px solid #b9c6bf}
+.vs>.ok{border-color:var(--bg)}.vs>.no{border-color:var(--coral)}
+.vs b,.nt b{display:block;font-size:14px;margin-bottom:6px}.vs small{font-size:13.5px;color:#a8492b}
+.mess{position:relative;height:112px;color:#5b6b67!important}
+.mess span{position:absolute;white-space:nowrap;font-size:15px}
+.mess span:nth-child(1){left:0;top:0;transform:rotate(-7deg)}.mess span:nth-child(2){left:52%;top:42px;transform:rotate(9deg);font-size:19px}.mess span:nth-child(3){left:6%;top:56px;transform:rotate(-12deg);font-size:13px}.mess span:nth-child(4){left:42%;top:82px;transform:rotate(5deg)}.mess span:nth-child(5){left:30%;top:32px;transform:rotate(-4deg);font-size:12px;text-decoration:line-through}
+.detail .cap{font-size:14px!important;color:#566e6a!important;margin-top:12px}
+.detail .cond{list-style:none;counter-reset:c;padding:0;margin:10px 0 0;color:var(--ink)}
+.cond li{counter-increment:c;position:relative;background:#fff;border-radius:12px;padding:12px 16px 12px 54px;margin-bottom:8px;border:2px solid transparent}
+.cond li:before{content:counter(c);position:absolute;left:14px;top:14px;width:28px;height:28px;border-radius:50%;background:var(--bg);color:#fff;display:grid;place-items:center;font-weight:700;font-size:14px}
+.cond b{display:block;font-size:15px}.cond li>span:not(.m){display:inline-block;margin-left:14px;color:#3f625c;font-size:15px}
+.cond .miss{border-color:var(--coral)}.cond i{display:block;font-style:normal;font-weight:700;font-size:13.5px;color:#a8492b}
+.tr{margin:12px 0 10px}.tr dt{font-weight:700;margin-top:12px}.tr dd{margin:6px 0 0;background:#eef0e3;border-radius:10px;padding:8px 14px;font-size:15px}
+.timer svg{width:min(210px,70%);height:auto;display:block;margin:auto}.timer text{font:900 40px 'Noto Sans KR',sans-serif;fill:#f5f0e6;text-anchor:middle}.timer .s{font-size:17px;font-weight:500}
+.log{margin-top:16px;background:#fff;border-radius:12px;padding:16px 18px}
+.log div{display:grid;grid-template-columns:34px 1fr 44px;gap:10px;align-items:center;font-size:14.5px;margin:7px 0}
+.log i{display:block;height:14px;border-radius:7px;background:#9db8ae}.log b{text-align:right}.log .slow i{background:#e0703c}.log .slow{font-weight:700;color:#a8492b}
+.log p{margin-top:10px}
+blockquote{margin:14px 0 0;background:var(--bg);color:var(--ivory);border-radius:14px;padding:16px 20px;font-size:16px}
+.nt{background:#fff;border-radius:12px;margin-top:12px;overflow:hidden}
+.nt section{padding:14px 18px;border-bottom:1px solid #e8e2d2;display:grid;grid-template-columns:84px minmax(0,1fr);column-gap:12px}
+.nt section p{grid-column:2}.nt b{grid-row:1/9;margin:2px 0 0}.nt .no{color:#a8492b}.detail .nt .no p{color:#a8492b;text-decoration:line-through;text-decoration-thickness:1.5px}
+.nt .ok{background:#eef0e3}.nt .chk{background:var(--bg);color:var(--ivory);border:0}.detail .nt .chk p{color:var(--ivory)}
 .pn{display:flex;justify-content:space-between;gap:12px;padding:20px 32px 28px}
 .dark{background:var(--deep);color:var(--ivory)}
 .dark .k{color:var(--coral)}.dark .lead{color:#c6d9d0}
@@ -117,6 +156,8 @@ nav .l a:not(.btn){display:none}
 .mob{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:9;background:#082a27f5;color:var(--ivory);padding:10px 16px;justify-content:space-between;align-items:center;gap:12px;font-size:13px}
 .mob .btn{min-height:42px;padding:0 20px;font-size:14px}
 footer{padding-bottom:90px}}
+@media(max-width:760px){.ex{padding:14px}.detail .q p{font-size:16px}.vs>div{padding:12px}.vs .m{font-size:.95em;letter-spacing:-.02em}.nt section{grid-template-columns:70px minmax(0,1fr);padding:12px 14px}.ratio b{padding:12px 14px}.ratio i{flex:1.35;padding:12px 4px}}
+@media(max-width:480px){.sv,.vs{grid-template-columns:minmax(0,1fr)}.sv svg{max-width:280px;margin:auto}}
 @media(max-width:760px){.detail .g{grid-template-columns:minmax(0,1fr);gap:26px}.detail{padding:22px 20px 4px}.bar{padding-left:20px}.pn{padding:18px 20px 24px}}
 @media(max-width:520px){.six{grid-template-columns:1fr}.w{padding:0 20px}}
 :focus-visible{outline:3px solid var(--coral);outline-offset:3px}
@@ -153,22 +194,21 @@ footer{padding-bottom:90px}}
 <footer><div class="w">임대웅 수학 · 분당 수내동 · 중2 ~ 고2<br>수학교육 전문가 임대웅의 개인 교육 브랜드입니다. 소속 학원 공식 홈페이지 및 신규 개원 학원 홈페이지가 아닙니다.</div></footer>
 <div class="mob"><span>분당 수내동 · 중2~고2 수학</span><a class="btn" data-tel href="#call">전화 상담</a></div>
 <dialog id="how" aria-labelledby="how-n"><div class="bar"><span id="how-n"></span><button type="button" id="how-x">닫기</button></div>
-<section class="detail" data-detail="1" hidden><h3>개념은 아는데 적용이 안 됩니다</h3><div class="g"><div><h4>같은 개념이 다른 말로 나옵니다</h4><p>개념을 몰라서가 아니라, 그 개념이 문제에서 어떤 말로 표현되는지 몰라 멈추는 경우가 많습니다. 그래서 표현을 개념으로 바꿔 읽는 연습을 합니다.</p>
-<h4>“x에 대한 항등식”</h4><ul class="say"><li>모든 x에 대하여 성립한다</li><li>어떠한 x에 대해서도 성립한다</li></ul>
-<h4>“일대일함수”</h4><ul class="say"><li>x₁ ≠ x₂이면 f(x₁) ≠ f(x₂)이다</li><li>실수 전체에서 증가한다, 또는 감소한다</li></ul><p style="margin-top:8px">여기에 치역과 공역까지 같으면 일대일대응입니다.</p></div><figure><img src="images/note-tangent.jpg" width="1100" height="774" loading="lazy" alt="x축에 접하는 원의 중심을 (a, r)로 놓고 방정식을 세운 손글씨 풀이"><figcaption>임대웅 선생님 손글씨 풀이. “x축에 접한다”는 말을 “중심에서 x축까지의 거리가 반지름과 같다”로 바꿔 읽습니다.</figcaption></figure></div></section>
-<section class="detail" data-detail="2" hidden><h3>알던 문제도 계산에서 틀립니다</h3><div class="g"><div><h4>계산이 돌아가는 경우</h4><p>더 짧고 효율적인 풀이를 보여주고, 학생이 직접 자기 문제에 적용해 보게 합니다.</p>
+<section class="detail" data-detail="1" hidden><h3>개념은 아는데 적용이 안 됩니다</h3><div class="g"><div><h4>같은 개념이 다른 말로 나옵니다</h4><p>개념을 몰라서가 아니라, 그 개념이 문제에서 어떤 말로 표현되는지 몰라 멈추는 경우가 많습니다.</p>
+<h4>표현을 개념으로 바꿔 읽습니다</h4><p>문제에는 “항등식”, “일대일함수”라고 바로 쓰여 있기보다 이렇게 표현될 때가 많습니다.</p>
+<dl class="tr"><dt>x에 대한 항등식</dt><dd>모든 x에 대하여 성립한다</dd><dd>어떠한 x에 대해서도 성립한다</dd><dt>일대일함수</dt><dd>x₁ ≠ x₂이면 f(x₁) ≠ f(x₂)이다</dd><dd>실수 전체에서 증가한다, 또는 감소한다</dd></dl><p>치역과 공역까지 같으면 일대일대응입니다.</p></div><div class="ex"><div class="q"><small>예시 문제</small><p><mark>모든 실수 x에 대하여</mark> <span class="m">(a − 2)x + (b + 3) = 0</span>이 성립할 때, <span class="m">a + b</span>의 값은?</p></div><ol class="st"><li><b>바꿔 읽기</b>“모든 실수 x에 대하여” = <em>x에 대한 항등식</em></li><li><b>개념 적용</b><span class="m">a − 2 = 0,  b + 3 = 0</span></li><li><b>답</b><span class="m">a = 2, b = −3</span>이므로 <span class="m">a + b = −1</span></li></ol><div class="q"><small>예시 문제</small><p><span class="m">x ≥ k</span>에서 정의된 함수 <span class="m">f(x) = x² − 4x + 1</span>이 <mark>x₁ ≠ x₂이면 f(x₁) ≠ f(x₂)</mark>를 만족할 때, k의 최솟값은?</p></div><div class="sv"><svg viewBox="0 0 240 180" role="img" aria-label="y=x²-4x+1의 그래프. 꼭짓점 x=2의 오른쪽만 굵게 표시"><path d="M10 100H230M40 172V8" class="ax"/><path d="M26.8,17.3 L28.2,24.6 L29.7,31.8 L31.1,38.8 L32.5,45.5 L34.0,52.1 L35.4,58.5 L36.8,64.8 L38.2,70.8 L39.7,76.7 L41.1,82.3 L42.5,87.8 L44.0,93.1 L45.4,98.2 L46.8,103.2 L48.2,107.9 L49.7,112.5 L51.1,116.8 L52.5,121.0 L54.0,125.0 L55.4,128.8 L56.8,132.4 L58.3,135.9 L59.7,139.1 L61.1,142.2 L62.5,145.1 L64.0,147.8 L65.4,150.3 L66.8,152.6 L68.3,154.8 L69.7,156.7 L71.1,158.5 L72.6,160.1 L74.0,161.4 L75.4,162.7 L76.8,163.7 L78.3,164.5 L79.7,165.2 L81.1,165.6 L82.6,165.9 L84.0,166.0" class="dim"/><path d="M84.0,166.0 L85.4,165.9 L86.9,165.6 L88.3,165.2 L89.7,164.5 L91.2,163.7 L92.6,162.7 L94.0,161.4 L95.4,160.1 L96.9,158.5 L98.3,156.7 L99.7,154.8 L101.2,152.6 L102.6,150.3 L104.0,147.8 L105.4,145.1 L106.9,142.2 L108.3,139.1 L109.7,135.9 L111.2,132.4 L112.6,128.8 L114.0,125.0 L115.5,121.0 L116.9,116.8 L118.3,112.5 L119.7,107.9 L121.2,103.2 L122.6,98.2 L124.0,93.1 L125.5,87.8 L126.9,82.3 L128.3,76.7 L129.8,70.8 L131.2,64.8 L132.6,58.5 L134.0,52.1 L135.5,45.5 L136.9,38.8 L138.3,31.8 L139.8,24.6 L141.2,17.3" class="hot"/><path d="M84 100V166" class="dash"/><circle cx="84" cy="166" r="5" class="dot"/><text x="80" y="92">2</text><text x="150" y="150" class="lb">x ≥ 2에서만</text><text x="150" y="168" class="lb">계속 증가</text></svg><p>표시한 말은 <em>일대일함수</em>라는 뜻입니다. 꼭짓점의 오른쪽만 남아야 하므로 k의 최솟값은 <b>2</b>입니다.</p></div></div></div></section>
+<section class="detail" data-detail="2" hidden><h3>알던 문제도 계산에서 틀립니다</h3><div class="g"><div><h4>계산이 돌아가는 경우</h4><p>더 짧고 효율적인 풀이를 보여주고, 학생이 자기 문제에 직접 적용해 보게 합니다.</p>
 <h4>풀이를 쓰지 않거나 글씨가 엉망인 경우</h4><p>원칙부터 잡습니다. 풀이를 제대로 쓰지 않은 문제는 제대로 푼 문제가 아닙니다.</p><div class="ratio"><b>풀이 80%</b><i>답 20%</i></div>
-<h4>정리될 때까지 교정합니다</h4><p>한 줄에 한 단계씩 쓰는 연습을 하고, 풀이가 어느 정도 정리될 때까지 계속 확인하고 고쳐 줍니다.</p></div><figure><img src="images/note-steps.jpg" width="1100" height="1357" loading="lazy" alt="두 축에 동시에 접하는 두 원의 중심 사이 거리를 한 줄씩 정리한 손글씨 풀이"><figcaption>임대웅 선생님 손글씨 풀이. 그림, 식 세우기, 대입, 정리, 답이 한 줄씩 이어집니다. 어디서 틀렸는지 바로 찾을 수 있는 풀이입니다.</figcaption></figure></div></section>
-<section class="detail" data-detail="3" hidden><h3>조건을 놓치고 읽습니다</h3><div class="g"><div><h4>조건이 몇 개인지부터 셉니다</h4><p>문제를 읽으면 식을 세우기 전에, 이 문제가 몇 개의 조건으로 이루어졌는지 나눠 봅니다. 함께 실은 문제의 조건은 세 개입니다.</p>
-<ol><li>중심이 직선 y = x + 1 위에 있다</li><li>점 (3, 2)를 지난다</li><li>x축에 접한다</li></ol>
-<h4>놓친 조건은 반복해서 짚습니다</h4><p>풀이가 막히면 “아직 쓰지 않은 조건이 뭐지?”부터 묻습니다. 자주 놓치는 조건은 스스로 챙길 때까지 되풀이해 강조합니다.</p></div><figure><img src="images/note-conditions.jpg" width="1100" height="898" loading="lazy" alt="중심이 y=x+1 위에 있고 점 (3,2)를 지나며 x축에 접하는 원의 방정식을 구한 손글씨 풀이"><figcaption>임대웅 선생님 손글씨 풀이. 세 조건을 하나씩 식으로 옮기면 원이 두 개 나옵니다.</figcaption></figure></div></section>
+<h4>정리될 때까지 교정합니다</h4><p>풀이가 어느 정도 정리될 때까지 연습하고, 나아질 때까지 계속 확인하고 고쳐 줍니다.</p></div><div class="ex"><div class="q"><small>예시 문제</small><p><span class="m">102² − 98²</span>을 계산하시오.</p></div><div class="vs"><div class="no"><b>돌아가는 계산</b><p><span class="m">102² = 10404</span></p><p><span class="m">98² = 9604</span></p><p><span class="m">10404 − 9604 = 800</span></p></div><div class="ok"><b>효율적인 계산</b><p><span class="m">(102 + 98)(102 − 98)</span></p><p><span class="m">= 200 × 4</span></p><p><span class="m">= 800</span></p></div></div><div class="q"><small>예시 문제</small><p><span class="m">2(x − 3) = 5x + 9</span>를 푸시오.</p></div><div class="vs"><div class="no"><b>고치기 전</b><p class="mess"><span>2x−6=5x+9</span><span>−3x</span><span>=15</span><span>x=−5</span><span>9+6</span></p></div><div class="ok"><b>고친 뒤</b><p><span class="m">2x − 6 = 5x + 9</span></p><p><span class="m">2x − 5x = 9 + 6</span></p><p><span class="m">−3x = 15</span></p><p><span class="m">x = −5</span></p></div></div><p class="cap">답은 같아도 고친 풀이는 어느 줄에서 틀렸는지 바로 찾을 수 있습니다.</p></div></div></section>
+<section class="detail" data-detail="3" hidden><h3>조건을 놓치고 읽습니다</h3><div class="g"><div><h4>조건이 몇 개인지부터 셉니다</h4><p>식을 세우기 전에, 이 문제가 몇 개의 조건으로 이루어졌는지 나눠 봅니다. 한 문장 안에 조건이 여러 개 숨어 있을 때가 많습니다.</p>
+<h4>놓친 조건은 반복해서 짚습니다</h4><p>“아직 쓰지 않은 조건이 뭐지?”를 계속 묻습니다. 자주 놓치는 조건은 스스로 챙길 때까지 되풀이해 강조하고 이야기해 줍니다.</p></div><div class="ex"><div class="q"><small>예시 문제</small><p>이차방정식 <span class="m">x² − 2kx + k + 6 = 0</span>이 <mark>서로 다른</mark> 두 <mark>양의</mark> 실근을 가질 때, 정수 k의 최솟값은?</p></div><p class="cap top">짧은 한 문장이지만 조건은 세 개입니다.</p><ol class="cond"><li><b>서로 다른 두 실근</b><span class="m">k² − k − 6 > 0</span><span>k &lt; −2 또는 k &gt; 3</span></li><li class="miss"><b>두 근의 합이 양수</b><span class="m">2k > 0</span><span>k &gt; 0</span><i>자주 놓치는 조건</i></li><li><b>두 근의 곱이 양수</b><span class="m">k + 6 > 0</span><span>k &gt; −6</span></li></ol><div class="vs"><div class="no"><b>합의 조건을 놓치면</b><p>k = −5</p><small>두 근이 모두 음수</small></div><div class="ok"><b>세 조건을 모두 쓰면</b><p>k &gt; 3</p><p>정수 k의 최솟값 4</p></div></div></div></div></section>
 <section class="detail" data-detail="4" hidden><h3>풀 수 있는데 시간이 부족합니다</h3><div class="g"><div><h4>시간도 연습합니다</h4><p>풀 줄 아는 문제를 시험장에서 못 푸는 일이 없도록, 시험 기간에는 타이머를 켜고 10분에 5문제씩 풉니다.</p>
-<h4>느린 이유를 나눠 봅니다</h4><p>시간이 넘은 문제는 어디서 멈췄는지 확인합니다.</p><ol><li>개념을 떠올리는 데 오래 걸렸는지</li><li>어떤 유형인지 판단이 늦었는지</li><li>계산이 길어졌는지</li></ol></div><div class="timer"><b>10분</b>타이머를 켜고 5문제<div><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span></div><p>한 문제에 평균 2분</p></div></div></section>
-<section class="detail" data-detail="5" hidden><h3>복합 문제의 첫 단서를 못 찾습니다</h3><div class="g"><div><h4>조건을 분류합니다</h4><p>복합 문제는 조건이 여러 개 섞여 있어 어렵게 보입니다. 먼저 조건을 종류별로 나눕니다.</p>
+<h4>어디서 느려졌는지 찾습니다</h4><p>끝나면 문제별로 걸린 시간을 함께 봅니다. 오래 걸린 문제는 이유를 나눠 봅니다.</p><ol><li>개념을 떠올리는 데 오래 걸렸는지</li><li>어떤 유형인지 판단이 늦었는지</li><li>계산이 길어졌는지</li></ol></div><div class="ex"><div class="timer"><svg viewBox="0 0 200 200" role="img" aria-label="10분 타이머"><circle cx="100" cy="100" r="86" fill="none" stroke="#ffffff26" stroke-width="12"/><circle cx="100" cy="100" r="86" fill="none" stroke="#ff9a6c" stroke-width="12" stroke-dasharray="540.4" stroke-linecap="round" transform="rotate(-90 100 100)"/><text x="100" y="106">10:00</text><text x="100" y="134" class="s">5문제</text></svg></div><div class="log"><small>10분 연습 기록 예시</small><div><span>1번</span><i style="width:36%"></i><b>1:20</b></div><div><span>2번</span><i style="width:41%"></i><b>1:30</b></div><div class=slow><span>3번</span><i style="width:100%"></i><b>3:40</b></div><div><span>4번</span><i style="width:41%"></i><b>1:30</b></div><div><span>5번</span><i style="width:55%"></i><b>2:00</b></div><p>3번에서 3분 40초. 계산이 길었는지, 유형 판단이 늦었는지부터 확인합니다.</p></div></div></div></section>
+<section class="detail" data-detail="5" hidden><h3>복합 문제의 첫 단서를 못 찾습니다</h3><div class="g"><div><h4>조건을 분류합니다</h4><p>복합 문제는 조건이 여러 개 섞여 있어 어렵게 보입니다. 먼저 각 조건이 무엇을 알려주는지 나눕니다.</p>
 <h4>“어느 조건부터 볼까?”</h4><p>바로 알려주지 않고 어디서 시작할지 묻습니다. 그리고 왜 그 조건이 먼저인지 학생이 직접 설명하게 합니다.</p>
-<h4>순서를 정하고 풉니다</h4><p>함께 실은 손글씨 풀이는 계산 전에 순서부터 적었습니다.</p><ol><li>공통현의 방정식</li><li>수선의 길이</li><li>피타고라스 정리</li></ol></div><figure><img src="images/note-order.jpg" width="1100" height="1357" loading="lazy" alt="두 원의 공통현의 길이를 세 단계로 나눠 구한 손글씨 풀이"><figcaption>임대웅 선생님 손글씨 풀이. 세 단계를 먼저 정하고 번호 순서대로 풀어갑니다.</figcaption></figure></div></section>
-<section class="detail" data-detail="6" hidden><h3>틀린 문제를 그대로 둡니다</h3><div class="g"><div><h4>오답노트를 씁니다</h4><p>오답노트는 답을 적는 노트가 아니라 생각을 적는 노트입니다. 조건, 구할 것, 사용한 개념, 틀린 이유, 풀이를 나눠 다시 적습니다.</p>
-<h4>다음 시간에 반드시 확인합니다</h4><p>쓰는 데서 끝나지 않습니다. 오답노트의 문제를 다시 풀어 왔는지 다음 수업에서 숙제로 검사합니다.</p></div><div class="timer"><b>다시 풀기</b>다음 수업에서 숙제로 확인<ol class="flow"><li>틀린 문제의 조건 정리</li><li>사용한 개념 확인</li><li>틀린 이유 적기</li><li>처음부터 다시 풀기</li></ol></div></div></section>
+<blockquote>“(가)부터요. f(1)과 f(5)가 같으면 축이 한가운데인 x = 3이라서, 식의 모양이 먼저 정해져요.”</blockquote><p class="cap">학생 설명의 예시입니다.</p></div><div class="ex"><div class="q"><small>예시 문제</small><p>이차함수 f(x)가 다음을 모두 만족할 때, f(4)의 값은?</p><p class="gn">(가) <span class="m">f(1) = f(5)</span><br>(나) f(x)의 최솟값은 −4이다.<br>(다) <span class="m">f(0) = 5</span></p></div><div class="sv"><svg viewBox="0 0 250 250" role="img" aria-label="축이 x=3이고 최솟값이 -4인 이차함수 그래프. 점 (1,0), (5,0), (0,5)를 지난다"><path d="M12 132H240M46 244V6" class="ax"/><path d="M118 14V244" class="dash"/><path d="M44.8,4.7 L48.5,26.5 L52.1,47.2 L55.8,66.7 L59.4,85.1 L63.1,102.4 L66.8,118.6 L70.4,133.7 L74.1,147.6 L77.7,160.5 L81.4,172.2 L85.1,182.8 L88.7,192.3 L92.4,200.7 L96.0,207.9 L99.7,214.0 L103.4,219.1 L107.0,223.0 L110.7,225.8 L114.3,227.4 L118.0,228.0 L121.7,227.4 L125.3,225.8 L129.0,223.0 L132.6,219.1 L136.3,214.0 L140.0,207.9 L143.6,200.7 L147.3,192.3 L150.9,182.8 L154.6,172.2 L158.3,160.5 L161.9,147.6 L165.6,133.7 L169.2,118.6 L172.9,102.4 L176.6,85.1 L180.2,66.7 L183.9,47.2 L187.5,26.5 L191.2,4.7" class="hot"/><circle cx="70" cy="132" r="5" class="dot"/><circle cx="166" cy="132" r="5" class="dot"/><circle cx="118" cy="228" r="5" class="dot"/><circle cx="46" cy="12" r="5" class="dot"/><text x="77" y="124">1</text><text x="150" y="124">5</text><text x="124" y="26">x = 3</text><text x="26" y="17">5</text><text x="128" y="238">−4</text></svg><ol class="st"><li><b>(가) 축</b><span class="m">x = 3</span></li><li><b>(나) 꼭짓점</b><span class="m">f(x) = a(x − 3)² − 4</span></li><li><b>(다) 벌어진 정도</b><span class="m">9a − 4 = 5,  a = 1</span></li><li><b>답</b><span class="m">f(4) = 1 − 4 = −3</span></li></ol></div></div></div></section>
+<section class="detail" data-detail="6" hidden><h3>틀린 문제를 그대로 둡니다</h3><div class="g"><div><h4>오답노트를 씁니다</h4><p>맞는 답을 옮겨 적는 것이 아니라, 왜 틀렸는지를 적습니다. 그리고 처음부터 다시 풉니다.</p>
+<h4>다음 시간에 반드시 확인합니다</h4><p>쓰는 데서 끝나지 않습니다. 오답노트의 문제를 다시 풀어 왔는지 다음 수업에서 숙제로 검사합니다.</p></div><div class="ex"><div class="q"><small>예시 문제</small><p>이차방정식 <span class="m">x² = 3x</span>를 푸시오.</p></div><div class="nt"><section class="no"><b>처음 풀이</b><p>양변을 x로 나누면 <span class="m">x = 3</span></p></section><section><b>틀린 이유</b><p>x가 0일 수도 있는데 x로 나눴다. 그래서 <span class="m">x = 0</span>이 사라졌다.</p></section><section class="ok"><b>다시 풀기</b><p><span class="m">x² − 3x = 0</span></p><p><span class="m">x(x − 3) = 0</span></p><p><span class="m">x = 0</span> 또는 <span class="m">x = 3</span></p></section><section class="chk"><b>다음 수업</b><p>풀이를 보지 않고 다시 풀어 왔는지 검사</p></section></div></div></div></section>
 <div class="pn"><button type="button" id="how-p">← 이전</button><button type="button" id="how-q">다음 →</button></div></dialog>
 <dialog id="zoom" aria-label="사진 크게 보기"><div class="bar"><span></span><button type="button">닫기</button></div><img alt=""></dialog>
 <script>{
