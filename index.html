@@ -143,10 +143,27 @@ blockquote{margin:14px 0 0;background:var(--bg);color:var(--ivory);border-radius
 .two .all{margin-top:8px}
 .two .all li{padding:4px 0 4px 14px;position:relative;font-size:15px;color:#d1e2da;line-height:1.55}
 .two .all li:before{content:"·";position:absolute;left:2px}
-.rep{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
-.rep dl{margin:0;background:#fffdf7;border:1px solid #e4dfd0;border-radius:22px;padding:8px 28px}
-.rep dl div{display:grid;grid-template-columns:96px 1fr;gap:14px;padding:15px 0;border-bottom:1px solid #ece7d9;font-size:15px}
-.rep dl div:last-child{border:0}.rep dt{font-weight:700}.rep dd{margin:0;color:#566e6a}
+.path{list-style:none;margin:44px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:30px}
+.path li{position:relative;display:flex}
+.path li+li:before{content:"→";position:absolute;left:-27px;top:50%;transform:translateY(-50%);font-size:22px;font-weight:900;color:#b4573a}
+.path button{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;font:inherit;color:inherit;cursor:pointer;background:#fffdf7;border:1px solid #e4dfd0;border-radius:18px;padding:22px 8px}
+.path button:hover{border-color:var(--coral)}
+.path i{font-style:normal;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--bg);color:var(--ivory);font-size:15px;font-weight:700}
+.path b{font-size:18px}.path span{font-size:13px;color:#566e6a}.path em{font-style:normal;font-size:13px;font-weight:700;color:#a8492b;margin-top:auto;padding-top:6px}
+.loop{margin-top:16px;text-align:center;font-size:14px;color:#566e6a}
+.send{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,360px);gap:44px;align-items:center;margin-top:56px;border-top:1px solid #d3d6c4;padding-top:40px}
+.send h3{font-size:26px;letter-spacing:-.03em;margin-bottom:16px}
+.send ol{margin:0;padding:0;list-style:none;counter-reset:m}
+.send li{counter-increment:m;position:relative;padding:0 0 18px 46px;font-size:16px;color:#3b5753}
+.send li b{display:block;color:var(--ink);font-size:17px}
+.send li:before{content:counter(m);position:absolute;left:0;top:2px;width:30px;height:30px;border-radius:50%;background:var(--bg);color:var(--ivory);display:grid;place-items:center;font-size:14px;font-weight:700}
+.send li+li:after{content:"";position:absolute;left:14px;top:-16px;height:16px;border-left:2px solid #b4573a}
+.msg{margin:0;background:#fffdf7;border:1px solid #e4dfd0;border-radius:22px;padding:18px}
+.msg figcaption{font-size:12.5px;color:#566e6a;margin-bottom:10px}
+.msg p{background:#fce9a8;border-radius:4px 16px 16px 16px;padding:14px 18px;font-size:15px;line-height:1.85}
+@media(max-width:760px){.send{grid-template-columns:1fr;gap:12px}}
+#home{width:min(560px,calc(100vw - 32px))}
+.hs ul{margin:6px 0 0;padding-left:20px;color:#3b5753}
 .ask{margin:14px 0 0}.ask a{color:inherit;text-decoration:underline;text-underline-offset:3px;display:inline-block;padding:6px 2px}
 footer{background:var(--deep);color:#a9c0b7;padding:34px 0 40px;font-size:13px}
 @media(max-width:860px){
@@ -154,7 +171,8 @@ nav .l a:not(.btn){display:none}
 .hero .w{grid-template-columns:1fr;min-height:0;padding-top:40px;gap:20px}
 .photo{max-width:360px;margin:0 auto;width:100%}
 .cta{padding-bottom:20px}
-.six{grid-template-columns:1fr 1fr}.cases,.two,.rep{grid-template-columns:1fr}.cases img{height:auto}
+.path{grid-template-columns:1fr}.path li+li:before{content:"↓";left:50%;top:-27px;transform:translateX(-50%);line-height:24px}.path button{flex-direction:row;text-align:left;padding:14px 16px;gap:12px}.path i{flex:none}.path b{font-size:16px;white-space:nowrap}.path span{flex:1}.path em{margin:0;padding:0;font-size:0}.path em:after{content:"›";font-size:22px}
+.six{grid-template-columns:1fr 1fr}.cases,.two{grid-template-columns:1fr}.cases img{height:auto}
 .steps{grid-template-columns:1fr}.steps div{padding-right:0}
 }
 @media(max-width:760px){.ex{padding:14px}.detail .q p{font-size:16px}.vs>div{padding:12px}.vs .m{font-size:.95em;letter-spacing:-.02em}.nt section{grid-template-columns:70px minmax(0,1fr);padding:12px 14px}.ratio b{padding:12px 14px}.ratio i{flex:1.35;padding:12px 4px}}
@@ -189,8 +207,9 @@ nav .l a:not(.btn){display:none}
 <div class="steps"><div><b>조건 읽기</b><p>주어진 조건과 구할 것을 정확히 정리합니다.</p></div><div><b>개념 연결</b><p>필요한 개념과 적용 조건을 확인합니다.</p></div><div><b>오류 점검</b><p>개념·계산·해석 중 막힌 지점을 구분합니다.</p></div><div><b>핵심 정리</b><p>풀이의 핵심과 기억할 내용을 정리합니다.</p></div><div><b>유사 문제 적용</b><p>다른 문제에서도 스스로 적용하는지 봅니다.</p></div></div>
 <div class="demo"><h3 class="dh">첨삭은 이렇게 합니다</h3><p class="lead">수업 방식을 보여드리려고 새로 만든 예시 이미지입니다. 실제 학생의 풀이가 아닙니다.</p><div class="cases"><figure><button type="button" class="im" data-zoom aria-label="흩어진 풀이를 정리된 풀이로 예시 이미지 크게 보기"><img src="images/demo-before-after.jpg" alt="예시 이미지. 왼쪽은 식이 흩어져 있고 답이 7인 풀이, 오른쪽은 조건, 완전제곱식, 그래프, 최솟값 -3과 최댓값 6을 차례로 적어 답 3을 구한 풀이" loading="lazy" width="1800" height="1170"></button><figcaption><h3>흩어진 풀이를 정리된 풀이로</h3><p>꼭짓점을 놓쳐 7이라고 답한 풀이를, 조건부터 차례로 써서 바로잡습니다.</p></figcaption></figure><figure><button type="button" class="im" data-zoom aria-label="잘한 줄과 놓친 줄을 함께 표시 예시 이미지 크게 보기"><img src="images/demo-red-pen.jpg" alt="예시 이미지. 빨간펜을 쥔 손이 이차방정식 풀이에 “좋아요!”, “조건이 하나 더 있지?”, “양수 k → k>0”이라고 첨삭하는 장면" loading="lazy" width="1800" height="1170"></button><figcaption><h3>잘한 줄과 놓친 줄을 함께 표시</h3><p>답만 고치지 않습니다. 맞은 과정은 짚어 주고, 놓친 조건은 질문으로 다시 찾게 합니다.</p></figcaption></figure></div></div>
 <div class="two" style="margin-top:60px"><article><h3>내신 과정</h3><p>개념에서 시험 실전까지, 학교별 범위와 학생의 취약점을 반영합니다.</p><ul class="key"><li>개념 정리</li><li>학교별 분석</li><li>심화 문제</li><li>실전·오답</li></ul><details><summary>자세히 보기</summary><ul class="all"><li>개념 정리</li><li>유형 분석 및 정리</li><li>학교별·지역별 유형 분석 및 정리</li><li>부교재·학습지 분석 및 정리</li><li>유사 문제 정리</li><li>심화 문제 해결력 키우기</li><li>실전 시험 연습</li><li>오답 정리</li></ul></details></article><article><h3>수능 · 심화</h3><p>복합 개념과 조건을 분석하고, 풀이 전략을 선택하는 힘을 기릅니다.</p><ul class="key"><li>수준별 정리</li><li>기출 선별</li><li>심화 개념</li><li>등급 전략</li></ul><details><summary>자세히 보기</summary><ul class="all"><li>개인별·수준별 정리</li><li>수능 유형 정리</li><li>수능에 필요한 심화 개념 정리</li><li>수능 전체 연도 및 최근 5개년 선별 정리</li><li>등급 향상을 위한 최선의 전략과 문제 풀이 제공</li></ul></details></article></div></div></section>
-<section class="s" style="background:#e8eadd"><div class="w rep"><div><p class="k">학부모님께</p><h2>수업에서의 공부가<br>가정에서도 보이도록.</h2><p class="lead">무엇을 배우는지, 어디서 막히는지, 어떤 피드백을 받았는지. 진도보다 구체적인 학습 상태를 전합니다.</p></div>
-<dl><div><dt>학습 내용</dt><dd>단원 · 학습 개념 · 진행 범위</dd></div><div><dt>과제 수행</dt><dd>제출 상태 · 미완료 과제 · 보완 계획</dd></div><div><dt>교사 피드백</dt><dd>이해 수준 · 풀이 습관 · 오류 원인</dd></div><div><dt>오답 점검</dt><dd>재풀이 상태 · 유사 문제 적용</dd></div><div><dt>다음 계획</dt><dd>다음 수업 목표 · 가정 학습 안내</dd></div></dl></div></section>
+<section class="s" style="background:#e8eadd"><div class="w"><p class="k">학부모님께</p><h2>수업에서의 공부가<br>가정에서도 보이도록.</h2><p class="lead">진도보다 구체적인 학습 상태를 전합니다. 단계를 누르면 내용을 볼 수 있습니다.</p>
+<ol class="path"><li><button type="button" data-step aria-haspopup="dialog"><i>1</i><b>학습 내용</b><span>단원 · 개념 · 범위</span><em>자세히 →</em></button></li><li><button type="button" data-step aria-haspopup="dialog"><i>2</i><b>과제 수행</b><span>제출 · 미완료 · 보완</span><em>자세히 →</em></button></li><li><button type="button" data-step aria-haspopup="dialog"><i>3</i><b>교사 피드백</b><span>이해 · 습관 · 원인</span><em>자세히 →</em></button></li><li><button type="button" data-step aria-haspopup="dialog"><i>4</i><b>오답 점검</b><span>재풀이 · 유사 문제</span><em>자세히 →</em></button></li><li><button type="button" data-step aria-haspopup="dialog"><i>5</i><b>다음 계획</b><span>수업 목표 · 가정 안내</span><em>자세히 →</em></button></li></ol><p class="loop">↻ 다음 계획은 다시 다음 수업으로 이어집니다.</p><div class="send"><div><h3>이렇게 전합니다</h3><ol><li><b>수업에서 기록</b>오답노트·개념테스트에 막힌 지점을 남깁니다.</li><li><b>주 1회 정리</b>기록을 모아 문자·카카오톡으로 보내드립니다.</li><li><b>가정에서 확인</b>궁금한 점은 답장이나 통화로 말씀해 주세요.</li></ol></div>
+<figure class="msg"><figcaption>메시지 예시 · 실제 학생 정보가 아닙니다</figcaption><p><b>이번 주 수업 안내</b><br>배운 것: 이차함수의 최대·최소<br>과제: 10문제 중 8문제<br>막힌 점: 범위 조건을 빠뜨림<br>다음 목표: 조건부터 적고 풀기<br>가정에서: 오답 1문제 다시 풀기</p></figure></div></div></section>
 </main>
 <footer><div class="w">임대웅 수학 · 분당 수내동 · 중2 ~ 고2<br>수학교육 전문가 임대웅의 개인 교육 브랜드입니다. 소속 학원 공식 홈페이지 및 신규 개원 학원 홈페이지가 아닙니다.<p class="ask">문의 <a data-tel data-phone-text href="#">010</a></p></div></footer>
 <dialog id="how" aria-labelledby="how-n"><div class="bar"><span id="how-n"></span><button type="button" id="how-x">닫기</button></div>
@@ -210,6 +229,7 @@ nav .l a:not(.btn){display:none}
 <section class="detail" data-detail="6" hidden><h3>틀린 문제를 그대로 둡니다</h3><div class="g"><div><h4>오답노트를 씁니다</h4><p>맞는 답을 옮겨 적는 것이 아니라, 왜 틀렸는지를 적습니다. 그리고 처음부터 다시 풉니다.</p>
 <h4>다음 시간에 반드시 확인합니다</h4><p>쓰는 데서 끝나지 않습니다. 오답노트의 문제를 다시 풀어 왔는지 다음 수업에서 숙제로 검사합니다.</p></div><div class="ex"><div class="q"><small>예시 문제</small><p>이차방정식 <span class="m">x² = 3x</span>를 푸시오.</p></div><div class="nt"><section class="no"><b>처음 풀이</b><p>양변을 x로 나누면 <span class="m">x = 3</span></p></section><section><b>틀린 이유</b><p>x가 0일 수도 있는데 x로 나눴다. 그래서 <span class="m">x = 0</span>이 사라졌다.</p></section><section class="ok"><b>다시 풀기</b><p><span class="m">x² − 3x = 0</span></p><p><span class="m">x(x − 3) = 0</span></p><p><span class="m">x = 0</span> 또는 <span class="m">x = 3</span></p></section><section class="chk"><b>다음 수업</b><p>풀이를 보지 않고 다시 풀어 왔는지 검사</p></section></div></div></div></section>
 <div class="pn"><button type="button" id="how-p">← 이전</button><button type="button" id="how-q">다음 →</button></div></dialog>
+<dialog id="home" aria-labelledby="home-n"><div class="bar"><span id="home-n"></span><button type="button" id="home-x">닫기</button></div><section class="detail hs" hidden><h3>학습 내용</h3><h4>이런 것을 봅니다</h4><ul><li>이번 수업의 단원과 핵심 개념</li><li>어디까지 진행했는지</li><li>어려워한 부분</li></ul><h4>전달 예시</h4><blockquote>“이차함수의 최대·최소를 배웠고, 범위가 있는 문제를 처음 다뤘습니다.”</blockquote></section><section class="detail hs" hidden><h3>과제 수행</h3><h4>이런 것을 봅니다</h4><ul><li>과제를 냈는지, 어디까지 풀었는지</li><li>풀이 과정을 썼는지</li><li>못 끝낸 과제를 언제 채울지</li></ul><h4>전달 예시</h4><blockquote>“10문제 중 8문제를 풀었습니다. 남은 2문제는 다음 수업 전까지 다시 풀어 옵니다.”</blockquote></section><section class="detail hs" hidden><h3>교사 피드백</h3><h4>이런 것을 봅니다</h4><ul><li>개념을 어느 정도 이해했는지</li><li>계산과 풀이를 쓰는 습관</li><li>틀린 이유가 개념·계산·해석 중 무엇인지</li></ul><h4>전달 예시</h4><blockquote>“개념은 이해했지만 범위 조건을 빠뜨립니다. 풀기 전에 조건부터 적게 하고 있습니다.”</blockquote></section><section class="detail hs" hidden><h3>오답 점검</h3><h4>이런 것을 봅니다</h4><ul><li>틀린 문제를 혼자 다시 풀었는지</li><li>비슷한 문제에도 적용하는지</li><li>아직 남은 약점</li></ul><h4>전달 예시</h4><blockquote>“지난 오답 3문제 중 2문제를 스스로 해결했습니다. 1문제는 한 번 더 봅니다.”</blockquote></section><section class="detail hs" hidden><h3>다음 계획</h3><h4>이런 것을 봅니다</h4><ul><li>다음 수업의 목표</li><li>집에서 할 일</li><li>가정에서 확인해 주시면 좋은 것</li></ul><h4>전달 예시</h4><blockquote>“다음 시간에는 그래프를 그려 범위를 확인합니다. 집에서는 오답 1문제만 다시 풀면 됩니다.”</blockquote></section><div class="pn"><button type="button" id="home-p">← 이전</button><button type="button" id="home-q">다음 →</button></div></dialog>
 <dialog id="zoom" aria-label="사진 크게 보기"><div class="bar"><span></span><button type="button">닫기</button></div><img alt=""></dialog>
 <script>{
 /* 여기만 고치면 됩니다: 전화번호 */
@@ -228,5 +248,12 @@ document.getElementById('how-x').addEventListener('click',()=>how.close());
 document.getElementById('how-p').addEventListener('click',()=>show(at-1));
 document.getElementById('how-q').addEventListener('click',()=>show(at+1));
 how.addEventListener('click',e=>{if(e.target===how)how.close();});
+const home=document.getElementById('home'),hs=[...home.querySelectorAll('.hs')];let hat=0;
+function step(i){hat=(i+hs.length)%hs.length;hs.forEach((d,k)=>d.hidden=k!==hat);document.getElementById('home-n').textContent='학부모님께 · '+(hat+1)+' / '+hs.length;home.scrollTop=0;}
+document.querySelectorAll('[data-step]').forEach((c,i)=>c.addEventListener('click',()=>{step(i);home.showModal();}));
+document.getElementById('home-x').addEventListener('click',()=>home.close());
+document.getElementById('home-p').addEventListener('click',()=>step(hat-1));
+document.getElementById('home-q').addEventListener('click',()=>step(hat+1));
+home.addEventListener('click',e=>{if(e.target===home)home.close();});
 }</script>
 </body></html>
