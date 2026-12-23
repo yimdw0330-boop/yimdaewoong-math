@@ -28,11 +28,16 @@ nav .l{display:flex;gap:26px;font-size:14px;align-items:center}
 .ans path{fill:none;stroke:#d93a2b;stroke-width:3.5;stroke-linecap:round;stroke-dasharray:1;animation:pen .9s .7s both ease-out}
 .paper .red{position:absolute;right:22px;bottom:20px;color:#d93a2b;transform:rotate(-5deg);animation:note .5s 1.7s both}
 .paper figcaption{position:absolute;right:16px;top:12px;font:12px/1.4 'Noto Sans KR',sans-serif;color:#7b8b86}
+.about{align-self:center;padding:28px 0}.hero .me .about .sub{margin:0}
+.cv,.won{list-style:none;margin:24px 0 0;padding:0}
+.cv li{font-size:clamp(20px,2.2vw,28px);font-weight:900;letter-spacing:-.03em;line-height:1.5}
+.won{border-top:1px solid var(--line);padding-top:16px;margin-top:18px}
+.won li{position:relative;padding:4px 0 4px 24px;font-size:16px;color:#d4e3dc}
+.won li:before{content:"✓";position:absolute;left:0;color:var(--coral);font-weight:700}
 @keyframes pen{from{stroke-dashoffset:1;opacity:0}1%{opacity:1}to{stroke-dashoffset:0}}
 @keyframes note{from{opacity:0;translate:0 10px}}
 @media(prefers-reduced-motion:reduce){.ans path,.paper .red{animation:none}}
 .hero .me{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:56px;align-items:end}
-.hero .me .sub{align-self:center;margin:0}
 .tag{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:5px 16px;font-size:14px;color:#d9e6df;margin-bottom:26px}
 h1{font-size:clamp(46px,7.4vw,104px);line-height:1.08;letter-spacing:-.05em;font-weight:900}
 h1 em{font-style:normal;color:var(--coral)}
@@ -189,7 +194,7 @@ html:has(dialog[open]){overflow:hidden}
 footer{background:var(--deep);color:#a9c0b7;padding:34px 0 40px;font-size:13px}
 @media(max-width:860px){
 nav .l a:not(.btn){display:none}
-.hero .top{grid-template-columns:minmax(0,1fr);grid-template-areas:"q" "p" "go";min-height:0;padding-top:30px;padding-bottom:36px}.paper{margin-top:18px;padding:24px 24px 52px;line-height:1.42}.paper .red{bottom:12px}.q0 .tag{margin-bottom:14px}.go{margin-top:20px}.go p{margin-bottom:12px}.hero .me{grid-template-columns:minmax(0,1fr);gap:0}.hero .me .sub{order:-1;margin-bottom:26px}
+.hero .top{grid-template-columns:minmax(0,1fr);grid-template-areas:"q" "p" "go";min-height:0;padding-top:30px;padding-bottom:36px}.paper{margin-top:18px;padding:24px 24px 52px;line-height:1.42}.paper .red{bottom:12px}.q0 .tag{margin-bottom:14px}.go{margin-top:20px}.go p{margin-bottom:12px}.hero .me{grid-template-columns:minmax(0,1fr);gap:0}.hero .me .about{order:-1;padding:0 0 26px}
 .photo{max-width:360px;margin:0 auto;width:100%}
 .cta{padding-bottom:20px}
 .path{grid-template-columns:1fr}.path li+li:before{content:"↓";left:50%;top:-27px;transform:translateX(-50%);line-height:24px}.path button{flex-direction:row;text-align:left;padding:14px 16px;gap:12px}.path i{flex:none}.path b{font-size:16px;white-space:nowrap}.path span{flex:1}.path em{margin:0;padding:0;font-size:0}.path em:after{content:"›";font-size:22px}
@@ -211,7 +216,9 @@ nav .l a:not(.btn){display:none}
 <p>x² = 3x</p><p>양변을 x로 나누면</p><p class="ans">x = 3<svg viewBox="0 0 130 62" aria-hidden="true"><path pathLength="1" d="M70 6C20 4 4 22 10 38s42 22 76 18 40-22 30-36S80 6 52 10"/></svg></p><p class="red">x = 0은 어디 갔지?</p><figcaption>예시 풀이</figcaption></figure>
 <div class="go"><p><b>답이 아니라, <em>풀이</em>를 봅니다.</b></p><a class="btn" href="#why">왜 틀리는지 보기</a></div></div>
 <div class="w me"><div class="photo"><img src="images/profile.jpg" alt="수학교육 전문가 임대웅" onerror="this.remove()"><div class="ph"><b>W</b><span>선생님 사진이 들어갈 자리</span></div><div class="name">임대웅<small>수학교육 전문가</small></div></div>
-<p class="sub">틀린 이유는 정답지에 없습니다. 학생의 풀이를 한 줄씩 따라가며 막힌 지점을 찾고, 다시 풀어낼 때까지 함께합니다.</p></div></header>
+<div class="about"><p class="sub">틀린 이유는 정답지에 없습니다. 학생의 풀이를 한 줄씩 따라가며 막힌 지점을 찾고, 다시 풀어낼 때까지 함께합니다.</p>
+<ul class="cv"><li>서울대 바이오소재학과 졸업</li><li>대치·분당 10년 이상 내신/수능 지도</li></ul>
+<ul class="won"><li>2022년도 대학수학능력시험 수학영역 만점자 배출</li><li>서울대 공대 및 KAIST 합격생 배출</li><li>SKY, 의대 등 최상위권 대학 다수 지도</li></ul></div></div></header>
 <div class="band" aria-hidden="true"><span>풀이를 봅니다 · 막힌 지점을 찾습니다 · 다시 풀게 합니다 · 풀이를 봅니다 · 막힌 지점을 찾습니다 · 다시 풀게 합니다 · </span><span>풀이를 봅니다 · 막힌 지점을 찾습니다 · 다시 풀게 합니다 · 풀이를 봅니다 · 막힌 지점을 찾습니다 · 다시 풀게 합니다 · </span></div>
 <main>
 <section class="s" id="why"><div class="w"><p class="k">열심히 하는데 왜 안 오를까</p><h2>수학이 막히는 이유는<br>대개 여섯 가지 중 하나입니다.</h2><p class="lead">같은 오답처럼 보여도 원인은 다릅니다. 원인에 따라 처방이 완전히 달라지기 때문에, 진도보다 먼저 막히는 지점부터 봅니다. 카드를 누르면 수업에서 어떻게 풀어가는지 볼 수 있습니다.</p>
